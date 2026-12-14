@@ -70,6 +70,13 @@ Le Camp Bruchési accueille les groupes scolaires pour des **classes natures** t
 - Format : Fichier Excel/Sheets fourni par le camp, ou formulaire imprimé
 - **Important :** Attribuer les groupes avant l'arrivée et informer les participants — les activités démarrent plus rapidement
 
+## Ratio d'encadrement
+
+| Saison | Encadrement par groupe de 26 à 30 élèves |
+|--------|------------------------------------------|
+| Classes vertes (printemps) | **2 animateurs** du camp |
+| Classes rouges (automne) et classes neige (hiver) | **1 animateur** du camp ; le ratio est comblé par **1 accompagnateur** de l'école |
+
 ---
 
 ## Allergies et restrictions — Classes natures

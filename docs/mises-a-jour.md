@@ -101,3 +101,11 @@ tableau des tarifs), `services/restauration.md` et
 `integration/zoom-virtual-agent.md` (mentions des trois produits). Aucun
 montant touché. Les mois exacts de chaque saison et les activités propres
 aux classes rouges restent à fournir.
+
+## 2026-12-14 — Ratio d'encadrement des classes nature
+
+Fourni par Nicolas de Lorimier le 14 décembre 2026 : **classes vertes, 2
+animateurs pour 26 à 30 élèves** ; **classes rouges et classes neige, 1
+animateur pour 26 à 30 élèves**, le ratio étant comblé par un accompagnateur
+de l'école. La voûte n'avait aucun ratio pour les classes nature. Ajouté dans
+`sejours/groupes-scolaires.md` (section « Ratio d'encadrement »).
