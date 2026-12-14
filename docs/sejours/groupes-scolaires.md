@@ -35,7 +35,7 @@ Le Camp Bruchési accueille les groupes scolaires pour des **classes natures** t
 
 ## Tarifs — Classes rouges (automne)
 
-*Mêmes tarifs que les classes neige.*
+*Mêmes tarifs que les classes neige. Mêmes activités que les classes vertes.*
 
 | Forfait | Tarif |
 |---------|-------|

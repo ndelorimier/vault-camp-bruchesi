@@ -109,3 +109,9 @@ animateurs pour 26 à 30 élèves** ; **classes rouges et classes neige, 1
 animateur pour 26 à 30 élèves**, le ratio étant comblé par un accompagnateur
 de l'école. La voûte n'avait aucun ratio pour les classes nature. Ajouté dans
 `sejours/groupes-scolaires.md` (section « Ratio d'encadrement »).
+
+## 2026-12-14 — Activités des classes rouges
+
+Précisé par Nicolas de Lorimier le 14 décembre 2026 : les classes rouges
+(automne) offrent **les mêmes activités que les classes vertes** (printemps).
+Ajouté sous les tarifs des classes rouges dans `sejours/groupes-scolaires.md`.
