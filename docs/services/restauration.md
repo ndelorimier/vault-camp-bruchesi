@@ -37,7 +37,7 @@ Les campeurs de jour peuvent apporter leur propre lunch ou commander le service 
 ## Programmes saisonniers
 
 - **Camp de Noël, Répit Weekend, Relâche** : repas inclus dans le tarif, préparés selon les mêmes standards
-- **Classes vertes / neige** : repas inclus selon le forfait choisi (journée avec dîner : +42 $ / enfant pour classes vertes; inclus dans les séjours avec nuitée)
+- **Classes vertes / rouges / neige** : repas inclus selon le forfait choisi (journée avec dîner : +42 $ / enfant pour classes vertes; inclus dans les séjours avec nuitée)
 
 ---
 

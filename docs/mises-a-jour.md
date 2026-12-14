@@ -82,3 +82,22 @@ Super C — a été ajouté partout où l'heure de départ figure, puisque la
 voûte ne le mentionnait pas encore. Aucun autre horaire touché : ni la
 navette du camp de jour, ni les heures d'arrivée et de départ au camp, ni
 aucun prix.
+
+## 2026-12-14 — Classes nature : un produit par saison
+
+Tranché par Nicolas de Lorimier le 14 décembre 2026 : **l'automne, ce sont
+les classes rouges**. Les classes vertes ont lieu **au printemps seulement**.
+Une saison, un produit : classes vertes au printemps, classes rouges à
+l'automne (mêmes tarifs que les classes neige), classes neige l'hiver.
+
+La voûte annonçait les classes vertes « été / automne » dans
+`sejours/groupes-scolaires.md` et « printemps et automne » dans
+`sejours/calendrier.md`, alors que les classes rouges occupaient déjà
+l'automne : deux produits la même saison, à deux prix. Corrigé dans
+`sejours/groupes-scolaires.md` (titre des tarifs des classes vertes),
+`sejours/calendrier.md` (sorties scolaires, ligne des classes rouges
+ajoutée), `sejours/inscription.md` (ligne des classes rouges ajoutée au
+tableau des tarifs), `services/restauration.md` et
+`integration/zoom-virtual-agent.md` (mentions des trois produits). Aucun
+montant touché. Les mois exacts de chaque saison et les activités propres
+aux classes rouges restent à fournir.

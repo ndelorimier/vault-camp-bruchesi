@@ -106,7 +106,8 @@ Arrivée : vendredi 19h · Départ : dimanche 16h.
 
 ## Sorties scolaires (à l'année)
 
-- **Classes vertes** : printemps et automne (journée, 1 nuit ou 2 nuits)
+- **Classes vertes** : printemps (journée, 1 nuit ou 2 nuits)
+- **Classes rouges** : automne (journée, 1 nuit ou 2 nuits)
 - **Classes neige** : hiver (journée, 1 nuit ou 2 nuits)
 
 !!! info "Inscription"

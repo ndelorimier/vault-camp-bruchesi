@@ -12,7 +12,7 @@ Le Camp Bruchési accueille les groupes scolaires pour des **classes natures** t
 
 ---
 
-## Tarifs — Classes vertes (été / automne)
+## Tarifs — Classes vertes (printemps)
 
 | Forfait | Tarif |
 |---------|-------|

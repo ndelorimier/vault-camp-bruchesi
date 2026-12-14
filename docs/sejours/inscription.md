@@ -70,6 +70,7 @@ Pour toute question : **(450) 563-3056** · [info@campbruchesi.ca](mailto:info@c
 | Classes neige — journée | 23,50 $/enfant |
 | Classes neige — 1 nuit | 115,50 $/personne |
 | Classes neige — 2 nuits | 195,25 $ |
+| Classes rouges (automne) | Mêmes tarifs que les classes neige |
 
 ---
 

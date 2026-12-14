@@ -75,7 +75,7 @@ C'est l'étape centrale : ZVA va crawler le vault et construire sa base de conna
 | Tarifs | `/sejours/inscription/` | Prix, annulations |
 | Transport | `/sejours/transport/` | Arrêts, horaires |
 | Quoi apporter | `/sejours/quoi-apporter/` | Listes bagages |
-| Groupes scolaires | `/sejours/groupes-scolaires/` | Classes vertes/neige |
+| Groupes scolaires | `/sejours/groupes-scolaires/` | Classes vertes/rouges/neige |
 | Emploi | `/sejours/emploi/` | Postes, PAM |
 | Hébergement | `/services/hebergement/` | Manoir, Maison du lac |
 | Activités | `/services/activites/` | Sports, nature |
